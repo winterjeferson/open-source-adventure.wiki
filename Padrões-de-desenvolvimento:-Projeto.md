@@ -3,7 +3,7 @@
 * **Gulp JS: https://gulpjs.com/docs/en/getting-started/quick-start**
 * Servidor Local
 
-Recomendações:
+# Recomendações:
 * VS Code: https://code.visualstudio.com/
 * Servidor: https://www.apachefriends.org/pt_br/index.html
 
