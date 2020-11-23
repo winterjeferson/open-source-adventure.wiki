@@ -1,1 +1,3 @@
-Welcome to the open-source-adventure wiki!
+# **Objetivos:**
+Manter um código limpo e acessível, independente do nível de experiência do desenvolvedor.
+Separar o **Front end** do **Back end**, facilitando a integração em diferentes linguagens.
