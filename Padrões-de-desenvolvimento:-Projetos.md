@@ -1,26 +1,10 @@
-# Dependências:
-* **NPM: https://www.npmjs.com/get-npm**
-* **Gulp JS: https://gulpjs.com/docs/en/getting-started/quick-start**
-* Servidor Local
+* Selecione a guia de projetos de acordo com sua área.
 
-# Recomendações:
-* VS Code: https://code.visualstudio.com/
-* Servidor: https://www.apachefriends.org/pt_br/index.html
+# KANBAN
+* O fluxo deve ser o seguinte:
+* backlog => to do => doing => test => done
 
-# Estrutura de pastas:
-* Pasta **development**: Onde ficam os arquivos abertos e onde devem ser alterados. Conhecida como **SRC** em muitos projetos. Deve ser versionada.
-* Pasta **homologation**: Onde os arquivos em desenvolvimento são exibidos no navegador. Não deve ser versionada.
-* Pasta **production**: Onde os arquivos são minificados após a conclusão do desenvolvimento. Conhecida como **DIST** em muitos projetos. Não deve ser versionada.
-
-# Estrutura de repositórios:
-* **Master > homologation > patch XX-XX-XX**
-* Deve ser clonado o repositório relativo ao patch atual. 
-* O repositório Master é o que estará disponível para a visualização no endereço de Github Pages.
-
-# Começando o desenvolvimento:
-* Clone o projeto
-* Abra um terminal na pasta **development/gulp** e execute o comando: **npm install**
-* Após a conclusão, abra um terminal na pasta **development/gulp** e execute o comando: **gulp**
-* Altere os arquivos na pasta **development** de acordo com sua task.
-* Visualize as alterações através de um endereço **localhost**.
-* Após a conclusão, abrir um Pool Request para a branch **homologation**. 
+* A guia **backlog** define as tarefas a serem realizadas durante a conclusão do projeto.
+* A guia **to do** define as tarefas separadas para serem entregues no patch atual.
+* A guia **doing** define as tarefas selecionadas e assinadas em desenvolvimento.
+* A guia **test** define as tarefas selecionadas e assinadas em desenvolvimento.
