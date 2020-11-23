@@ -1,5 +1,5 @@
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/mcd7lqpUzIA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
-
+# **Sobre como contribuir no Github:**
+https://www.youtube.com/watch?v=mcd7lqpUzIA&ab_channel=Rocketseat
 
 # **Objetivos:**
 * Manter um código limpo e acessível, independente do nível de experiência do desenvolvedor.
