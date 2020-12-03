@@ -20,8 +20,8 @@
 
 # Começando o desenvolvimento:
 * Clone a branch referente ao patch atual do projeto (**patch-XX-XX-XX**).
-* Após a instalação das dependências, abra um terminal na pasta **development/gulp** e execute o comando: **npm install**
+* Após a instalação das dependências, abra um terminal na pasta **development/gulp** e execute o comando: **npm install**. Este procedimento é necessário somente na instalação ou atualizações de tasks do **Gulp**.
 * Após a conclusão, abra um terminal na pasta **development/gulp** e execute o comando: **gulp**
 * Altere os arquivos na pasta **development** de acordo com sua task.
 * Commits e pushs devem ser feitos somente na pasta **development**.
-* Após a conclusão, abrir um Pool Request para a branch **patch-XX-XX-XX**. 
+* Após a conclusão, abrir um **Pool Request** para a branch **patch-XX-XX-XX**. 
