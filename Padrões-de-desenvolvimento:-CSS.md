@@ -1,3 +1,4 @@
+* Toda a nomenclatura deve ser em inglês.
 * Estilizar somente via classe.
 * O css do projeto é desenvolvido em **SASS:** https://sass-lang.com/
 * O padrão de nomenclatura é o **Padrão BEM:** http://getbem.com/introduction/
