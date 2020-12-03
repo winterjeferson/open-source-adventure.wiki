@@ -6,4 +6,12 @@ https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Introduction_to_Object-O
 
 # Boas Práticas:
 * lowerCamelCase: https://pt.wikipedia.org/wiki/CamelCase
-* responsabilidade única
+* Responsabilidade única de métodos / classes.
+
+## Gulp / Lint padrões:
+* É recomendado o uso de aspas simples.
+* É recomendado o uso de comparativos **!==** ao invés de **!=**.
+* É proibido o uso de **eval**.
+* É proibido o uso de **alert**.
+* É proibido o uso de **var**.
+* É proibida a redeclaração de variáveis.
