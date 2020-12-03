@@ -5,6 +5,7 @@ https://www.w3schools.com/js/js_es6.asp
 https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Introduction_to_Object-Oriented_JavaScript
 
 # Boas Práticas:
+* Toda a nomenclatura deve ser em inglês.
 * lowerCamelCase: https://pt.wikipedia.org/wiki/CamelCase
 * Responsabilidade única de métodos / classes.
 
