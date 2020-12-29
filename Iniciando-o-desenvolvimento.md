@@ -1,5 +1,6 @@
 ## Dependências
 
+Primeiramente, instale as dependências:
 * Node js / NPM: https://nodejs.org/en/
 * Gulp JS: https://gulpjs.com/docs/en/getting-started/quick-start
 * Editorconfig :https://editorconfig.org/#download
