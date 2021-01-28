@@ -25,4 +25,5 @@ Primeiramente, instale as dependências:
 * Altere os arquivos na pasta **src** de acordo com sua task.
 * Monitore no terminal os retornos do **gulp**.
 * Ao finalizar a taks, execute o comando **gulp deploy** para minificar os assets.
+* Commits e branches devem ter nomenclatura em inglês.
 * Após a conclusão, abrir um **Pool Request** para a branch **dev**. 
