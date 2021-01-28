@@ -10,20 +10,19 @@ Primeiramente, instale as dependências:
 * VS Code: https://code.visualstudio.com/
 
 ## Estrutura de pastas:
-* Pasta **development**: Onde ficam os arquivos abertos e onde devem ser alterados. Conhecida como **SRC** em muitos projetos. Deve ser versionada.
-* Pasta **homologation**: Onde os arquivos em desenvolvimento são exibidos no navegador. Não deve ser versionada.
-* Pasta **production**: Onde os arquivos são minificados após a conclusão do desenvolvimento. Conhecida como **DIST** em muitos projetos. Não deve ser versionada.
+* Pasta **src**: Onde ficam os arquivos abertos e onde devem ser alterados. Deve ser versionada.
+* Pasta **docs**: Onde os arquivos são minificados e visualizados após a conclusão do desenvolvimento.
 
-## Estrutura de repositórios:
-* **Master > patch-XX-XX-XX**
-* Deve ser clonado o repositório relativo ao patch atual. 
-* O repositório Master é o que estará disponível para a visualização no endereço de Github Pages.
+## Estrutura de branchs:
+* **master -> dev -> branch local**
+* No fechamento do pacote, acontecerá o merge da branch **dev** para a branch **master**,,
+* A branch Master/docs/ é o que estará disponível para a visualização no endereço de Github Pages.
 
 ## Começando o desenvolvimento:
-* Clone a branch referente ao patch atual do projeto (**patch-XX-XX-XX**).
-* Após a instalação das dependências, abra um terminal na pasta **development/gulp** e execute o comando: **npm install**. Este procedimento é necessário somente na instalação ou atualizações de tasks do **Gulp**.
-* Após a conclusão, abra um terminal na pasta **development/gulp** e execute o comando: **gulp**
-* Altere os arquivos na pasta **development** de acordo com sua task.
+* Clone a branch **dev**.
+* Após a instalação das dependências, abra um terminal na raiz do projeto e execute o comando: **npm install**. Este procedimento é necessário somente na instalação ou atualizações de tasks do **Gulp**.
+* Após a conclusão, execute no terminal o comando: **gulp**
+* Altere os arquivos na pasta **src** de acordo com sua task.
 * Monitore no terminal os retornos do **Gulp**.
-* Commits e pushs devem ser feitos somente na pasta **development**.
-* Após a conclusão, abrir um **Pool Request** para a branch **patch-XX-XX-XX**. 
+* Ao finalizar a taks, execute o comando **gulp deploy** para minificar os assets.
+* Após a conclusão, abrir um **Pool Request** para a branch **dev**. 
