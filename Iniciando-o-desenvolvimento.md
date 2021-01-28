@@ -20,9 +20,9 @@ Primeiramente, instale as dependências:
 
 ## Começando o desenvolvimento:
 * Clone a branch **dev**.
-* Após a instalação das dependências, abra um terminal na raiz do projeto e execute o comando: **npm install**. Este procedimento é necessário somente na instalação ou atualizações de tasks do **Gulp**.
+* Após a instalação das dependências, abra um terminal na raiz do projeto e execute o comando: **npm install**. Este procedimento é necessário somente na instalação ou atualizações de tasks do **gulp**.
 * Após a conclusão, execute no terminal o comando: **gulp**
 * Altere os arquivos na pasta **src** de acordo com sua task.
-* Monitore no terminal os retornos do **Gulp**.
+* Monitore no terminal os retornos do **gulp**.
 * Ao finalizar a taks, execute o comando **gulp deploy** para minificar os assets.
 * Após a conclusão, abrir um **Pool Request** para a branch **dev**. 
