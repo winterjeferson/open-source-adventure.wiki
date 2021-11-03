@@ -1,6 +1,6 @@
 * Selecione a guia de projetos de acordo com sua área:
 https://github.com/winterjeferson/open-source-adventure/projects
-* Selecione e assine uma das tarefas da guia **to do**.
+* Selecione e assine (assignee) uma das tarefas da guia **to do**.
 
 # KANBAN
 * O fluxo deve ser o seguinte:
